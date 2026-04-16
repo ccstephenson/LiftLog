@@ -6,6 +6,9 @@ LiftLog is a simple fitness web app I built using React and TypeScript. The goal
 
 The app uses the ExerciseDB API to pull in real exercise data, and everything runs as a single-page application with React Router.
 
+## Live Demo
+https://lift-log-rho.vercel.app/
+
 ## Features
 
 - Filter exercises by body part
